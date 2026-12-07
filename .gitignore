@@ -1,0 +1,14 @@
+# 构建产物
+dupclean.exe
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# 由 tools/make_icon.py 生成，不入库
+assets/dupclean.ico
+assets/dupclean.png
+
+# 运行产物
+dupclean-undo.csv
